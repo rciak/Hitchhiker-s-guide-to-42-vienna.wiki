@@ -1,4 +1,4 @@
-# 🖖 Welcome to the wiki Hitchhiker-s-guide-to-42-vienna! 🌐
+# 🖖 Welcome to Hitchhiker-s-guide-to-42-vienna wiki! 🌐
 
 Clone this wiki via ssh by executing
 
